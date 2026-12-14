@@ -10,7 +10,7 @@ are triggered into the normal state ("quench") and cooled back into superconduct
 > **This is not a superconducting motor, and not an "ESC with superconductors inside".
 > It is a speed controller built on a different physical principle.**
 
-A SharkRift research project. Open source under BSD-3-Clause. SharkRift is for-profit;
+A SharkRift research project. Open source under GPL-3.0. SharkRift is for-profit;
 the research is published.
 
 ---
@@ -158,4 +158,4 @@ Everything downstream waits on Rime-01.
 
 ## License
 
-BSD-3-Clause. © SharkRift.
+GPL-3.0. © SharkRift.
